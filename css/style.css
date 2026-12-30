@@ -845,3 +845,16 @@ body.home .brand-logo{ height:23px; }  /* +25% from 16px */
     .feature-date { font-size: 1.6rem; letter-spacing: 0.2em; }
 }
 
+/* =========================================
+   YouTube / Keikoba links (footer)
+   ========================================= */
+.site-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; }
+.site-links-footer { justify-content: center; margin-bottom: 28px; }
+.site-link {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 44px;
+    color: #fff; text-decoration: none; font-family: var(--font-sans);
+    font-size: 0.9rem; letter-spacing: 0.08em; transition: opacity 0.3s ease;
+}
+.site-link:hover, .site-link:active { opacity: 0.7; }
+.site-link-icon { width: 26px; height: 26px; display: block; flex: none; }
+.site-link-phoenix { width: auto; height: 22px; filter: brightness(0) invert(1); }
